@@ -7,7 +7,7 @@ Feature: Updating my user profile
 
   Scenario: update my user profile
     Given  I navigate to the login page
-    And I enter the "<Username>" and "<Password>"
+    And I enter the configured test account credentials
     Then should be able to update the about section
     And select from the drop list of showdead and noprocrast list
     And able to select my maxvisit

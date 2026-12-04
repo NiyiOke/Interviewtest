@@ -4,3 +4,8 @@ created Login.feature
 and Updatingmyinfo.feature
 
 Created a TestRunner. java incase you would like to run the test Via the method. you can you the @test tag to run the test.
+
+Set HN_TEST_USERNAME and HN_TEST_PASSWORD in the test process environment for
+login. Registration reads HN_SIGNUP_USERNAME and HN_SIGNUP_PASSWORD. The profile
+update step reads HN_TEST_EMAIL.
+Supply a dedicated test account and an address you control for these scenarios.
